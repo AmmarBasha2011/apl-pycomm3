@@ -1,0 +1,18 @@
+{
+  "name": "pycomm3",
+  "version": "1.0.0",
+  "title": "مكتبة pycomm3 للغة APL",
+  "description": "اتصال أجهزة PLC. كلمات عربية للغة APL تلف حزمة pycomm3.",
+  "entry": "pycomm3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycomm3"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycomm3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycomm3"
+}
