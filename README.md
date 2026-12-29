@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pycomm3 للغة APL
 
 اتصال أجهزة PLC. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pycomm3`.
